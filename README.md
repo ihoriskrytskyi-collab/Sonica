@@ -524,8 +524,8 @@ a bowl full of gold bars sitting on a table
 ## How To
 
 For full command line instructions run `aimg --help`
-
-```python
+   
+```   python
 from imaginairy import imagine, imagine_image_files, ImaginePrompt, WeightedPrompt, LazyLoadingImage
 
 url = "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Thomas_Cole_-_Architect%E2%80%99s_Dream_-_Google_Art_Project.jpg/540px-Thomas_Cole_-_Architect%E2%80%99s_Dream_-_Google_Art_Project.jpg"
